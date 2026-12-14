@@ -1,0 +1,51 @@
+﻿#,ID,Cohort,Archetype,Target Compound,Primary DOI,Reagents,Amounts,Step Amounts Populated,Verdict,Raw Source File,Correction Status
+1,SYN1,A,Keggin,H3[α-PW12O40],10.1016/s0021-9258(18)86325-6; 10.1002/9780470132326.ch49,5/5,5/5,Yes,PASS,SYN1.txt,Unchanged (PASS)
+2,SYN7,A,Keggin,[EMIM]3[α-SiW12O40],10.1080/00958972.2010.495774,4/4,4/4,Yes,PASS,SYN7.txt,Unchanged (PASS)
+3,SYN26,A,Keggin,Na5[α-AlW12O40]·13H2O,10.1021/ja982908j; 10.1002/9780470132586.ch17,3/3,3/3,No,REVIEW,SYN26.txt,Corrected in selected.json
+4,SYN45,A,Keggin,H3[PMo12O40],10.1016/s0021-9258(18)86325-6,6/6,5/6,Yes,PASS,SYN45.txt,Unchanged (PASS)
+5,SYN154-1,A,Keggin,[Cu2(BTC)4/3(H2O)2]6[H2GeW12O40]·(C4H12N)2·xH2O (x = 25-30),10.1021/ja807357r,5/5,5/5,No,REVIEW,SYN154-1.txt,Corrected in selected.json
+6,SYN159-2,A,Wells-Dawson,[(n-C4H9)4N]11H[α-P2W18O62],10.1021/ic50191a021,6/6,3/3,No,REVIEW,SYN159-2.txt,Corrected in selected.json
+7,SYN161,A,Wells-Dawson,K16[α-Si2W18O66]·25H2O,10.1039/b307276b,3/3,2/3,Yes,FAIL,SYN161.txt,Corrected in selected.json
+8,SYN164,A,Wells-Dawson,(Bu4N)4[W18O54(SO3)2],10.1002/anie.200500541,5/8,5/5,Yes,REVIEW,SYN164.txt,Corrected in selected.json
+9,SYN165,A,Wells-Dawson,[BMIM]4[α-S2W18O62],10.1021/ic062022d.s002,6/6,5/5,Yes,PASS,SYN165.txt,Unchanged (PASS)
+10,SYN179,A,Wells-Dawson,(TEAH)6[α-Mo18O54(SO3)2]·4H2O,10.1002/anie.200352896,5/6,5/5,Yes,PASS,SYN179.txt,Unchanged (PASS)
+11,SYN269,A,Lindqvist & Isopoly Clusters,Cs6[P2W5O23]·7.5H2O,10.1021/ja00397a060,4/4,2/2,Yes,PASS,SYN269.txt,Unchanged (PASS)
+12,SYN356,A,Lindqvist & Isopoly Clusters,K8[Nb6O19]·16H2O,10.1007/s10876-006-0049-x,2/2,2/2,No,PASS,SYN356.txt,Unchanged (PASS)
+13,SYN371,A,Lindqvist & Isopoly Clusters,K8[Ta6O19]·17H2O,10.1021/ic50191a021,4/4,3/3,Yes,PASS,SYN371.txt,Unchanged (PASS)
+14,SYN312,A,Lindqvist & Isopoly Clusters,[(n-C4H9)4N]3[V10O28H3],10.1002/9780470132586.ch15,7/7,5/7,Yes,FAIL,SYN312.txt,Corrected in selected.json
+15,SYN271-2,A,Lindqvist & Isopoly Clusters,Na9[Ho(W5O18)2]·xH2O,10.1021/ic801630z,4/4,3/4,Yes,REVIEW,SYN271-2.txt,Corrected in selected.json
+16,SYN214-1,A,Anderson-Evans Frameworks,(NH4)3[Al(III)Mo6O24H6]·7H2O,10.1016/s0277-5387(00)80791-3,3/3,2/3,Yes,FAIL,SYN214-1.txt,Corrected in selected.json
+17,SYN214-2,A,Anderson-Evans Frameworks,(NH4)3[Fe(III)Mo6O24H6]·7H2O,10.1016/s0277-5387(00)80791-3,3/3,2/3,Yes,FAIL,SYN214-2.txt,Corrected in selected.json
+18,SYN214-3,A,Anderson-Evans Frameworks,(NH4)3[Cr(III)Mo6O24H6]·7H2O,10.1016/s0277-5387(00)80791-3,3/3,2/3,Yes,REVIEW,SYN214-3.txt,Corrected in selected.json
+19,SYN216-1,A,Anderson-Evans Frameworks,(NH4)4[Zn(II)Mo6O24H6]·5H2O,10.1016/s0277-5387(00)80791-3,3/3,3/3,Yes,REVIEW,SYN216-1.txt,Corrected in selected.json
+20,SYN217,A,Anderson-Evans Frameworks,(NH4)4[XMo6O24H6]·5H2O (X = Cu(II)),10.1016/s0277-5387(00)80791-3,4/4,4/4,Yes,PASS,SYN217.txt,Unchanged (PASS)
+21,SYN62,A,Lacunary / Substituted / Giant Clusters,K7[PW11O39]·12H2O,10.1021/ic00084a008,4/4,4/4,Yes,PASS,SYN62.txt,Unchanged (PASS)
+22,SYN63,A,Lacunary / Substituted / Giant Clusters,[(CH3)4N]4Na2H2[α-PW11O39]·8H2O,10.1039/b209076g,6/6,5/5,No,REVIEW,SYN63.txt,Corrected in selected.json
+23,SYN183,A,Lacunary / Substituted / Giant Clusters,K9[α1-LiP2W17O61]·20H2O,10.1002/9780470132586.ch18,7/7,7/7,Yes,PASS,SYN183.txt,Unchanged (PASS)
+24,SYN243,A,Lacunary / Substituted / Giant Clusters,Na2(Himi)4[MnMo9O32]·2H2O,10.1021/ja073153w; 10.1002/chem.200901112,4/4,3/3,No,REVIEW,SYN243.txt,Corrected in selected.json
+25,SYN263,A,Lacunary / Substituted / Giant Clusters,[(C4H9)3N]4[(C6H5PO3)2W5O15],10.1002/9780470132586.ch23,6/6,5/6,Yes,FAIL,SYN263.txt,Corrected in selected.json
+26,SYN486,B,Lacunary / Substituted,Cs2[H2PW9Ni3O34(OH)3(H2O)5]·5H2O,10.1021/ic981138+,6/6,3/3,Yes,PASS,SYN486.txt,Unchanged (PASS)
+27,SYN103,B,Lacunary / Substituted,Cs6H[A-α-Si(NbO2)3W9O37]·8H2O,10.1021/ic0341845,6/6,6/6,Yes,PASS,SYN103.txt,Unchanged (PASS)
+28,SYN42,B,Keggin,(NH4)6[ZnW12O40]·15H2O,10.1039/jr9580002597,3/3,0/0,Yes,REVIEW,SYN42.txt,Corrected in selected.json
+29,SYN582,B,Isopoly / Heterometal Cluster,(PyH)5[Fe13O4F24(OMe)12]·4H2O·CH3OH,10.1021/ja025590a,3/3,0/0,No,REVIEW,SYN582.txt,Corrected in selected.json
+30,SYN216-2,B,Anderson-Evans Frameworks,(NH4)4[Ni(II)Mo6O24H6]·5H2O,10.1016/s0277-5387(00)80791-3,3/3,3/3,Yes,PASS,SYN216-2.txt,Unchanged (PASS)
+31,SYN194-01,B,Preyssler / Giant Cluster,(NH4)14[NaP5W30O110]·31H2O,10.1002/9780470132586.ch20,4/5,4/5,Yes,REVIEW,SYN194.txt,Corrected in selected.json
+32,SYN178,B,Wells-Dawson,[BMIM]4[α-S2Mo18O62],10.1021/ic062022d.s002,6/6,5/5,Yes,PASS,SYN178.txt,Unchanged (PASS)
+33,SYN119-01,B,Lacunary Keggin,Na9[α-AlW11O39]·15H2O,10.1021/ja982908j,3/3,3/3,Yes,PASS,SYN119.txt,Unchanged (PASS)
+34,SYN580,B,Organo-Sb / Mn Cluster,[Mn(PhSb)12O28(MnO2)(C6H5N2CH3CN)],10.1021/ja068214p,5/5,1/1,Yes,REVIEW,SYN580.txt,Corrected in selected.json
+35,SYN98-1,B,Substituted Keggin,(n-Bu4N)4[α-SiMoW11O40],10.1021/ja00375a044,9/9,6/6,Yes,PASS,SYN98-1.txt,Unchanged (PASS)
+36,SYN543-1,B,POM Chain,[(CH3)4N]8[Co(H2O)5]2n{[Co(H2O)5]2n(CoAsVMo9O33)2n}Co(H2O)4(CoAsVMo9O33)2]·20nH2O,10.1002/ejic.200600519,5/5,5/5,Yes,PASS,SYN543-1.txt,Unchanged (PASS)
+37,SYN417,B,Lindqvist,[(n-C4H9)4N]2[W6O19],10.1002/9780470132586.ch15,8/8,7/8,Yes,FAIL,SYN417.txt,Corrected in selected.json
+38,SYN85,B,Lacunary Keggin,(CN3H6)7Na[SiW11O39]·(CH3)2CO·8H2O,10.1039/b514169a,5/6,5/5,Yes,REVIEW,SYN85.txt,Corrected in selected.json
+39,SYN447,B,Giant Keplerate,Na8K14(VO)2[{(Mo(VI))Mo(VI)5O21(H2O)3}10{(Mo(VI))Mo(VI)5O21(H2O)3(SO4)}2{V(IV)O(H2O)}20{V(IV)O}10({KSO4}5)2]·ca.150H2O,10.1002/anie.200500697,5/5,5/5,No,REVIEW,SYN447.txt,Corrected in selected.json
+40,SYN327,B,Polyoxovanadate,(N(Me)4)4[As8V14O42(0.5H2O)],10.1039/c39910000260,4/4,3/3,No,REVIEW,SYN327.txt,Corrected in selected.json
+41,SYN50,B,Keggin,(n-Bu4N)4[β-SiMo12O40],10.1021/ic00144a006,7/7,6/6,Yes,PASS,SYN50.txt,Unchanged (PASS)
+42,SYN46,B,Keggin,Na2H[α-PMo12O40]·14H2O,10.1021/ic00144a006,5/5,5/5,Yes,PASS,SYN46.txt,Unchanged (PASS)
+43,SYN91,B,Lacunary Keggin,Na10[α-SiW9O34]·18H2O,10.1021/ic50174a060,5/5,4/5,Yes,FAIL,SYN91.txt,Corrected in selected.json
+44,SYN171,B,Dawson-Type Cluster,K6[H3W18O56(IO6)]·9H2O,10.1002/anie.200800041,5/5,4/4,Yes,REVIEW,SYN171.txt,Corrected in selected.json
+45,SYN188,B,Substituted Wells-Dawson,(TMA)6H3[P2W15V3O62]·6H2O,10.1021/ja00271a025,5/5,5/6,Yes,REVIEW,SYN188.txt,Corrected in selected.json
+46,SYN390,B,Isopoly / POM Hybrid,[{Cu2(tpyrpyz)}2{γ-Mo8O26}]·7H2O,10.1016/j.molstruc.2003.08.027,4/4,4/4,No,REVIEW,SYN390.txt,Corrected in selected.json
+47,SYN455,B,Substituted Keggin,(n-Pr4N)5[H4VW11O40],10.1016/s1387-7003(03)00179-5,7/8,4/6,Yes,FAIL,SYN455.txt,Corrected in selected.json
+48,SYN43,B,Keggin,Ba3[ZnW12O40]·28H2O,10.1039/jr9580002597,3/3,0/0,No,PASS,SYN43.txt,Unchanged (PASS)
+49,SYN428,B,Paratungstate / Isopoly,(Pr4N)5H[H2W12O40],10.1039/b006264m,10/10,5/6,Yes,REVIEW,SYN428.txt,Corrected in selected.json
+50,SYN154-5,B,Keggin-MOF Hybrid,[Cu2(BTC)4/3(H2O)2]6[HAsMo12O40]·(C4H12N)2·xH2O (x = 25-30),10.1021/ja807357r,5/5,5/5,No,REVIEW,SYN154-5.txt,Corrected in selected.json
